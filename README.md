@@ -55,7 +55,7 @@
 ---
 
 ## 🤝 Let's Connect
-- 🌐 Portfolio: https://dxzkvixy0ufv.trickle.host/
+- 🌐 Portfolio: https://shreyam-portfolio-zeta.vercel.app/
 - 📧 Email: p.shreyambbk@gmail.com
 
 ---
