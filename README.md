@@ -16,16 +16,16 @@
 
 ---
 
-## 🧠 About Me
-- 🎓 2nd Year **B.Tech CSE Student**
-- 💻 Passionate about **Web Development & JavaScript**
-- 🌱 Currently learning **Full-Stack Development**
-- 🧩 Interested in **AI + Web + Automation**
-- 🏆 Open Source Contributor (**SWOC 2026**)
+## About Me
+-  2nd Year **B.Tech CSE Student**
+-  Passionate about **Web Development & JavaScript**
+-  Currently learning **Full-Stack Development**
+-  Interested in **AI + Web + Automation**
+-  Open Source Contributor (**SWOC 2026**)
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,php,mysql,python,c,cpp&theme=dark" />
@@ -33,20 +33,20 @@
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
-- 📚 **Study Buddy**  
+-  **Study Buddy**  
   A platform to find and connect with study partners based on subjects, availability, and preferences.
 
-- 🔄 **File Converter**  
+-  **File Converter**  
   A utility web app to convert files between different formats with a clean and simple UI.
 
-- 🚧 **Full-Stack Extension Project** *(In Progress)*  
+-  **Full-Stack Extension Project** *(In Progress)*  
   A browser extension built using full-stack technologies — **coming soon** 🚀
 
 ---
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 - Actively building projects and contributing consistently  
 - Focused on **clean code, automation, and system design**  
@@ -54,9 +54,9 @@
 
 ---
 
-## 🤝 Let's Connect
-- 🌐 Portfolio: https://shreyam-portfolio-zeta.vercel.app/
-- 📧 Email: p.shreyambbk@gmail.com
+##  Let's Connect
+-  Portfolio: https://shreyam-portfolio-zeta.vercel.app/
+-  Email: p.shreyambbk@gmail.com
 
 ---
 
