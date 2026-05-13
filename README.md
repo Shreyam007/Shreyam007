@@ -23,13 +23,14 @@
 ```ts
 const shreyam = {
   role        : "Aspiring Software Engineer & Full Stack Developer",
-  university  : "Pimpri Chinchwad University, Pune  |  B.Tech CSE  (2024–2028)",
+  education   : "B.Tech CSE @ Pimpri Chinchwad University, Pune (2024-2028)",
   gpa         : "SGPA: 8.76",
-  location    : "Pune, Maharashtra, India 📍",
-  focus       : ["Full Stack Development", "AI Integration", "LLM & NLP Systems"],
-  currentlyOn : "Building OfferTrack — AI-powered job tracking platform",
-  lookingFor  : "Internships & Collaborative Opportunities 🚀",
-  funFact     : "Silver Medalist @ IIMOC 2025 — ranked 29th out of 209 teams 🥈",
+  location    : "Pune, Maharashtra, India",
+  skills      : ["Full Stack Dev", "AI Integration", "LLMs & NLP", "Cloud Deploy"],
+  currentlyOn : "OfferTrack -> AI-powered job tracking platform",
+  lookingFor  : "Internships & Collaborative Opportunities",
+  achievement : "Silver @ IIMOC 2025 -> ranked 29th / 209 teams (Top 13.9%)",
+  contact     : "p.shreyambbk@gmail.com",
 };
 ```
 
@@ -142,7 +143,7 @@ Full-stack **multi-format file conversion** platform:
 </td>
 <td width="50%" valign="top">
 
-### 🐍 Snake Game + Portfolio
+### 🐍 [Snake Game](https://snakesss-nokia.netlify.app/) + Portfolio
 > *VaultOfCodes Internship, 2025*
 
 `HTML5` `CSS3` `JavaScript`
@@ -153,25 +154,14 @@ Frontend internship deliverables:
 - 📖 Recipe book with dynamic UI & animations
 - 🎨 3+ production-grade web apps delivered
 
+[![Live Demo](https://img.shields.io/badge/Play_Snake_Game-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://snakesss-nokia.netlify.app/)
+
 </td>
 </tr>
 </table>
 </div>
 
 ---
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=shreyampandey&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff&count_private=true" width="49%" alt="GitHub Stats"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shreyampandey&theme=tokyonight&hide_border=true&background=0d1117&stroke=a78bfa&ring=a78bfa&fire=f472b6&currStreakLabel=ffffff&sideLabels=ffffff&dates=8b949e" width="49%" alt="Streak Stats"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyampandey&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=ffffff&langs_count=8" width="50%" alt="Top Languages"/>
-
-</div>
 
 ---
 
@@ -212,12 +202,6 @@ Frontend internship deliverables:
 > Delivered 3+ responsive web applications using HTML5, CSS3 & vanilla JavaScript — including a portfolio, recipe book, and a Snake Game showcasing strong DOM manipulation and game logic.
 
 ---
-
-## 📈 Contribution Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shreyampandey&bg_color=0d1117&color=a78bfa&line=a78bfa&point=f472b6&area=true&hide_border=true" width="100%"/>
-</div>
 
 ---
 
