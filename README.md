@@ -232,7 +232,7 @@ Frontend internship deliverables:
 
 ### 🤝 Let's connect and build something amazing!
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shreyam-pandey)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/shreyam-pandey](https://www.linkedin.com/in/shreyam-pandey-07712b325/))
 [![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:p.shreyambbk@gmail.com)
 
 <br/>
