@@ -6,13 +6,13 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shreyam-pandey)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:p.shreyambbk@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=Codeforces&logoColor=white)](https://codeforces.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com/shreyam007)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=Codeforces&logoColor=white)](https://codeforces.com/profile/shreyam_code26)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](#)
 
-![Profile Views](https://komarev.com/ghpvc/?username=shreyampandey&label=Profile+Views&color=a78bfa&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=Shreyam007&label=Profile+Views&color=a78bfa&style=flat-square)
 
 </div>
 
@@ -22,14 +22,21 @@
 
 ```ts
 const shreyam = {
-  role        : "Aspiring Software Engineer & Full Stack Developer",
+  role        : "Full Stack Developer | AI & Backend Engineer",
   education   : "B.Tech CSE @ Pimpri Chinchwad University, Pune (2024-2028)",
-  gpa         : "SGPA: 8.76",
+  cgpa        : "8.25",
   location    : "Pune, Maharashtra, India",
-  skills      : ["Full Stack Dev", "AI Integration", "LLMs & NLP", "Cloud Deploy"],
-  currentlyOn : "OfferTrack -> AI-powered job tracking platform",
-  lookingFor  : "Internships & Collaborative Opportunities",
-  achievement : "Silver @ IIMOC 2025 -> ranked 29th / 209 teams (Top 13.9%)",
+  internships : [
+    "Backend Dev Intern @ InnerWhispers Mental Health Services",
+    "MERN Stack Developer Intern @ Xyzon Innovations Pvt. Ltd.",
+    "AI Intern @ Infosys Springboard (Virtual Internship 7.0)",
+  ],
+  currentlyOn : "OfferTrack → AI-powered job intelligence platform",
+  lookingFor  : "High-impact Internships & Collaborative Opportunities",
+  achievement : [
+    "Silver @ IIMOC 2025 → ranked 29th / 209 teams (Top ~14%)",
+    "HackerRank Orchestrate Certificate of Excellence → Top ~4.4% globally in AI Agent building",
+  ],
   contact     : "p.shreyambbk@gmail.com",
 };
 ```
@@ -59,11 +66,13 @@ const shreyam = {
 
 ### ⚙️ Backend & Databases
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![OAuth2](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### 🤖 AI / ML
@@ -71,6 +80,7 @@ const shreyam = {
 ![NLP](https://img.shields.io/badge/NLP-FF6F61?style=for-the-badge&logo=huggingface&logoColor=white)
 ![GenAI](https://img.shields.io/badge/Generative_AI-00C7B7?style=for-the-badge&logo=google&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8B5CF6?style=for-the-badge&logo=openai&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-FF6C37?style=for-the-badge&logo=probot&logoColor=white)
 
 ### 🚀 DevOps & Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -90,24 +100,42 @@ const shreyam = {
 <tr>
 <td width="50%" valign="top">
 
-### 📋 [OfferTrack](https://github.com/shreyampandey)
+### 📋 [OfferTrack](https://github.com/Shreyam007/OfferTracker)
 > *Jan 2026 – Present*
 
 `Next.js` `TypeScript` `PostgreSQL` `REST API` `AI` `Vercel`
 
-Production-ready **full-stack job tracking platform** with:
+Production-ready **LLM-powered job intelligence platform** with:
 - 🔐 Secure auth — OTP-based recovery & session management
 - 🤖 AI resume parsing, match prediction & mock interviews
 - ⚡ CI/CD pipeline deployed on Vercel
 - 🏗️ Modular dashboard architecture
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](https://offertrack.vercel.app)
-[![Source](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com)
+[![Source](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/Shreyam007/OfferTracker)
 
 </td>
 <td width="50%" valign="top">
 
-### 🔍 [Plagiarism X](https://github.com/shreyampandey)
+### 💸 [SpendAudit / Credex](https://github.com/Shreyam007/credex)
+> *2025 – Present*
+
+`Node.js` `Express` `AI` `Rule Engine` `REST API`
+
+**Rule-based AI optimization engine** for smart spend analysis:
+- 🧠 AI-driven rule engine for financial pattern detection
+- 📊 Automated credit & spend audit workflows
+- ⚙️ Modular backend architecture for extensibility
+- 🔍 Intelligent anomaly flagging & insights
+
+[![Source](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/Shreyam007/credex)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔍 [Plagiarism X](https://github.com/Shreyam007/PLAGIARISM-X)
 > *2025 – Present*
 
 `Next.js` `TypeScript` `NLP` `AI` `REST API` `Vercel`
@@ -118,27 +146,7 @@ AI-powered **plagiarism detection platform** featuring:
 - ⚡ Real-time analysis with efficient result rendering
 - 🎯 Clean, responsive full-stack UI
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](#)
-[![Source](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](#)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔄 [Universal File Converter](https://github.com/shreyampandey)
-> *2025 – Present*
-
-`Next.js` `TypeScript` `Node.js` `REST API` `Vercel`
-
-Full-stack **multi-format file conversion** platform:
-- 🗂️ Supports multiple file formats seamlessly
-- 📤 RESTful APIs for upload, process & download
-- 💅 Intuitive Tailwind CSS responsive UI
-- 🌐 Cross-platform performance optimized
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](#)
-[![Source](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](#)
+[![Source](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/Shreyam007/PLAGIARISM-X)
 
 </td>
 <td width="50%" valign="top">
@@ -163,15 +171,40 @@ Frontend internship deliverables:
 
 ---
 
----
-
 ## 🏆 Achievements & Highlights
 
-| 🥈 | **Silver Award — IIMOC 2025** | Team *'Nextquant'* ranked **29th / 209 teams** (Top 13.9 percentile) |
+| 🥈 | **Silver Award — IIMOC 2025** | Team *'Nextquant'* ranked **29th / 209 teams** (Top ~14%) |
 |:---:|:---|:---|
+| 🤖 | **HackerRank Orchestrate — Certificate of Excellence** | Top **~4.4% globally** in AI Agent building (May 2026) |
 | ⚽ | **Inter-House Football Champion** | Leadership, teamwork & competitive spirit |
-| 🤖 | **Arduino Motion Detection System** | Faculty-appreciated hardware + software implementation |
-| 🎓 | **SGPA: 8.76** | B.Tech CSE — Pimpri Chinchwad University |
+| 🔧 | **Arduino Motion Detection System** | Faculty-appreciated hardware + software implementation |
+| 🎓 | **CGPA: 8.25** | B.Tech CSE — Pimpri Chinchwad University |
+
+---
+
+## 💼 Experience
+
+**AI Intern** @ **Infosys Springboard** *(Virtual Internship 7.0)* · *2026 – Present*
+
+> Working on AI/ML modules and intelligent agent systems as part of Infosys Springboard's flagship virtual internship program.
+
+---
+
+**MERN Stack Developer Intern** @ **Xyzon Innovations Pvt. Ltd.** *(Remote)* · *2026 – Present*
+
+> Building and maintaining full-stack features using MongoDB, Express.js, React, and Node.js; contributing to product development cycles with a focus on scalable backend APIs and responsive frontends.
+
+---
+
+**Backend Development Intern** @ **InnerWhispers Mental Health Services** *(Remote)* · *2026 – Present*
+
+> Developing secure, scalable backend services for a mental health platform — focused on REST API design, database architecture, and privacy-conscious data handling.
+
+---
+
+**Front End Developer Intern** @ **VaultOfCodes** *(Virtual)* · *Jun 2025 – Jul 2025*
+
+> Delivered 3+ responsive web applications using HTML5, CSS3 & vanilla JavaScript — including a portfolio, recipe book, and a Snake Game showcasing strong DOM manipulation and game logic.
 
 ---
 
@@ -195,21 +228,11 @@ Frontend internship deliverables:
 
 ---
 
-## 💼 Experience
-
-**Front End Developer Intern** @ **VaultOfCodes** *(Virtual)* · *Jun 2025 – Jul 2025*
-
-> Delivered 3+ responsive web applications using HTML5, CSS3 & vanilla JavaScript — including a portfolio, recipe book, and a Snake Game showcasing strong DOM manipulation and game logic.
-
----
-
----
-
 <div align="center">
 
 ### 🤝 Let's connect and build something amazing!
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shreyam-pandey)
 [![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:p.shreyambbk@gmail.com)
 
 <br/>
