@@ -8,7 +8,7 @@ I build agent systems, RAG pipelines and the web apps around them.
 
 **Open to 2027 internships** · Pune, India
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-087f68?style=for-the-badge)](https://shreyam-portfolio-zeta.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-087f68?style=for-the-badge)](https://portfolio-navy-alpha-c8xacaq4up.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/shreyam-pandey-07712b325/)
 [![Email me](https://img.shields.io/badge/Email_me-b3362b?style=for-the-badge)](mailto:p.shreyambbk@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-41506a?style=for-the-badge)](https://leetcode.com/u/olo70l1Qv7/)
