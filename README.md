@@ -49,8 +49,7 @@ Fingerprint matching (Winnowing) across PDF, DOCX, text and code, with exportabl
 
 | Role | Company | When |
 |:--|:--|:--|
-| AI Engineering Intern | Infosys Springboard | Jul 2026 – present |
-| Backend AI Engineering Intern | FlyRank | 2026 – present |
+| AI Engineering Intern | Infosys Springboard | Jul 2026 – Sep 2026 |
 | Backend Development Intern | InnerWhispers | 2026 – Aug 2026 |
 | MERN Stack Intern | Xyzon Innovations | 2026 – Aug 2026 |
 | Front End Developer Intern | VaultOfCodes | Jun – Jul 2025 |
